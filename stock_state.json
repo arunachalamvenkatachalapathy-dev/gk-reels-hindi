@@ -1073,7 +1073,11 @@
       "run_id": "46662969606",
       "youtube_id": "dRjoVUkFmqE",
       "destinations": {
-        "youtube": "dRjoVUkFmqE"
+        "youtube": "dRjoVUkFmqE",
+        "instagram": {
+          "id": "18140833990731654",
+          "url": "https://www.instagram.com/reel/DgaJnfMpuiy/"
+        }
       },
       "published_at": "2026-12-01T14:03:28.671716+00:00"
     }
