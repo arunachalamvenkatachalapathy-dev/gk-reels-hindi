@@ -1145,7 +1145,11 @@
       "run_id": "47122267982",
       "youtube_id": "CDtHY5f6e5A",
       "destinations": {
-        "youtube": "CDtHY5f6e5A"
+        "youtube": "CDtHY5f6e5A",
+        "instagram": {
+          "id": "18121702709086827",
+          "url": "https://www.instagram.com/reel/DgfTPnahIis/"
+        }
       },
       "published_at": "2026-12-03T14:03:27.985670+00:00"
     }
