@@ -1152,6 +1152,15 @@
         }
       },
       "published_at": "2026-12-03T14:03:27.985670+00:00"
+    },
+    "2026-12-04:morning": {
+      "key": "2026-12-04:morning",
+      "slot": "morning",
+      "opens_at": "2026-12-04T07:30:00+05:30",
+      "drift_seconds": 199,
+      "status": "pending",
+      "question_id": "q0203",
+      "run_id": "47248539868"
     }
   },
   "published_ids": [
@@ -2421,6 +2430,18 @@
       "run_id": "47150717546",
       "event": "schedule",
       "slot": null,
+      "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-04T02:03:19.443461+00:00",
+      "run_id": "47248539868",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2026-12-04:morning",
+        "slot": "morning",
+        "opens_at": "2026-12-04T07:30:00+05:30",
+        "drift_seconds": 199
+      },
       "mode": "scheduled"
     }
   ],
