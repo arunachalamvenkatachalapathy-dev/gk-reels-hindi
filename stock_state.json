@@ -1158,9 +1158,14 @@
       "slot": "morning",
       "opens_at": "2026-12-04T07:30:00+05:30",
       "drift_seconds": 199,
-      "status": "pending",
+      "status": "published",
       "question_id": "q0203",
-      "run_id": "47248539868"
+      "run_id": "47248539868",
+      "youtube_id": "2BPiQ7GRu00",
+      "destinations": {
+        "youtube": "2BPiQ7GRu00"
+      },
+      "published_at": "2026-12-04T02:03:29.402657+00:00"
     }
   },
   "published_ids": [
@@ -1227,7 +1232,8 @@
     "q0193",
     "q0194",
     "q0195",
-    "q0198"
+    "q0198",
+    "q0203"
   ],
   "checks": [
     {
