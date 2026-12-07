@@ -1289,7 +1289,11 @@
       "run_id": "47837223830",
       "youtube_id": "PHAGjobqjx8",
       "destinations": {
-        "youtube": "PHAGjobqjx8"
+        "youtube": "PHAGjobqjx8",
+        "instagram": {
+          "id": "18354228388249491",
+          "url": "https://www.instagram.com/reel/DgpmXIuxScx/"
+        }
       },
       "published_at": "2026-12-07T14:03:14.475210+00:00"
     }
