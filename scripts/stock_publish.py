@@ -27,6 +27,12 @@ def load(p):
     return json.loads(Path(p).read_text())
 
 
+def redact(text):
+    """Strip URL query strings and Meta tokens before anything is recorded."""
+    text = re.sub(r"(https?://[^\s?'\"]+)\?[^\s'\"]*", r"\1", str(text))
+    return re.sub(r"EAA[A-Za-z0-9]{20,}", "[redacted]", text)
+
+
 def save(p, x):
     Path(p).write_text(json.dumps(x, ensure_ascii=False, indent=2) + "\n")
 
@@ -284,12 +290,12 @@ def retry_instagram_failures_safely(sd, state, config, drive, work, mode):
         state.setdefault("recovery_errors", []).append({
             "at": datetime.now(timezone.utc).isoformat(),
             "destination": "instagram",
-            "error": type(exc).__name__ + ": " + str(exc),
+            "error": redact(type(exc).__name__ + ": " + str(exc)),
             "run_id": os.getenv("GITHUB_RUN_ID"),
         })
-        state["recovery_errors"] = state["recovery_errors"][-50:]
+        state["recovery_errors"] = [dict(e, error=redact(e.get("error", ""))) for e in state["recovery_errors"][-50:]]
         persist(sd, state, config, "Record failed Instagram recovery without blocking fresh stock")
-        print("Instagram recovery failed; receipt remains unresolved: " + str(exc))
+        print("Instagram recovery failed; receipt remains unresolved: " + redact(exc))
         if mode == "instagram-retry":
             raise
         return False
@@ -401,7 +407,7 @@ def main():
             state["slots"][slot["key"]]["destinations"] = destinations
             persist(sd, state, config, "Record confirmed Hindi stock Instagram receipt")
         except Exception as exc:
-            state["slots"][slot["key"]].setdefault("destination_errors", {})["instagram"] = str(exc)[:200]
+            state["slots"][slot["key"]].setdefault("destination_errors", {})["instagram"] = redact(exc)[:200]
             persist(sd, state, config, "Record Hindi stock Instagram destination failure")
             raise
     else:
