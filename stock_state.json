@@ -2915,7 +2915,7 @@
     {
       "at": "2026-12-10T02:21:16.158205+00:00",
       "destination": "instagram",
-      "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media?fields=id%2Ccaption%2Ctimestamp%2Cpermalink&limit=15&access_token=EAAXwyosWq6EBSuxGIw0mJhu7zi1JoNSCvuzEbBOPWtOivJKFFh7hsU5Psm2ojo9iEjMZAbaIbPL5xxnEt9rb5cLgZC8AuKvsaycaIzQbGPaYmp4UFWN6CGk8ZAaPhg35hOV50yzpQNFeAUdSZBD7HcX8dpIAfOkPztyNnp7YEvezCPTu9ZBC7oYg0ZB5KgKzNp60kQIDqAZBf9XhAIQZAO4a7iDZCZAHNe4X4yjysbVxxvT3rdbdG9EwZDZD",
+      "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media",
       "run_id": "48455725001"
     }
   ]
