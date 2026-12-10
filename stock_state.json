@@ -2915,6 +2915,18 @@
       "event": "schedule",
       "slot": null,
       "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-10T14:02:51.127373+00:00",
+      "run_id": "48563071047",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2026-12-10:afternoon",
+        "slot": "afternoon",
+        "opens_at": "2026-12-10T19:30:00+05:30",
+        "drift_seconds": 171
+      },
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [],
@@ -2930,6 +2942,12 @@
       "destination": "instagram",
       "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media?fields=id%2Ccaption%2Ctimestamp%2Cpermalink&limit=15&access_token=EAAXwyosWq6EBSuxGIw0mJhu7zi1JoNSCvuzEbBOPWtOivJKFFh7hsU5Psm2ojo9iEjMZAbaIbPL5xxnEt9rb5cLgZC8AuKvsaycaIzQbGPaYmp4UFWN6CGk8ZAaPhg35hOV50yzpQNFeAUdSZBD7HcX8dpIAfOkPztyNnp7YEvezCPTu9ZBC7oYg0ZB5KgKzNp60kQIDqAZBf9XhAIQZAO4a7iDZCZAHNe4X4yjysbVxxvT3rdbdG9EwZDZD",
       "run_id": "48476053338"
+    },
+    {
+      "at": "2026-12-10T14:02:56.652098+00:00",
+      "destination": "instagram",
+      "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media?fields=id%2Ccaption%2Ctimestamp%2Cpermalink&limit=15&access_token=EAAXwyosWq6EBSuxGIw0mJhu7zi1JoNSCvuzEbBOPWtOivJKFFh7hsU5Psm2ojo9iEjMZAbaIbPL5xxnEt9rb5cLgZC8AuKvsaycaIzQbGPaYmp4UFWN6CGk8ZAaPhg35hOV50yzpQNFeAUdSZBD7HcX8dpIAfOkPztyNnp7YEvezCPTu9ZBC7oYg0ZB5KgKzNp60kQIDqAZBf9XhAIQZAO4a7iDZCZAHNe4X4yjysbVxxvT3rdbdG9EwZDZD",
+      "run_id": "48563071047"
     }
   ]
 }
