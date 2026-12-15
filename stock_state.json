@@ -3285,6 +3285,18 @@
       "event": "schedule",
       "slot": null,
       "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-15T14:02:53.033157+00:00",
+      "run_id": "49557901294",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2026-12-15:afternoon",
+        "slot": "afternoon",
+        "opens_at": "2026-12-15T19:30:00+05:30",
+        "drift_seconds": 173
+      },
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [],
@@ -3420,6 +3432,12 @@
       "destination": "instagram",
       "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media",
       "run_id": "49528021172"
+    },
+    {
+      "at": "2026-12-15T14:03:00.288506+00:00",
+      "destination": "instagram",
+      "error": "HTTPError: 400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media",
+      "run_id": "49557901294"
     }
   ]
 }
