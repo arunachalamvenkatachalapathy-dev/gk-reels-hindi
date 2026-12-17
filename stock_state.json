@@ -1612,9 +1612,14 @@
       "slot": "morning",
       "opens_at": "2026-12-17T07:30:00+05:30",
       "drift_seconds": 209,
-      "status": "pending",
+      "status": "published",
       "question_id": "q0245",
-      "run_id": "49955815196"
+      "run_id": "49955815196",
+      "youtube_id": "IKDNquPMaao",
+      "destinations": {
+        "youtube": "IKDNquPMaao"
+      },
+      "published_at": "2026-12-17T02:03:45.019944+00:00"
     }
   },
   "published_ids": [
@@ -1707,7 +1712,8 @@
     "q0234",
     "q0236",
     "q0238",
-    "q0241"
+    "q0241",
+    "q0245"
   ],
   "checks": [
     {
