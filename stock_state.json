@@ -1704,7 +1704,10 @@
       "destinations": {
         "youtube": "Ufjh3SHPsU8"
       },
-      "published_at": "2026-12-19T14:02:26.467762+00:00"
+      "published_at": "2026-12-19T14:02:26.467762+00:00",
+      "destination_errors": {
+        "instagram": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media"
+      }
     }
   },
   "published_ids": [
