@@ -1691,6 +1691,15 @@
       "destination_errors": {
         "instagram": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media"
       }
+    },
+    "2026-12-19:afternoon": {
+      "key": "2026-12-19:afternoon",
+      "slot": "afternoon",
+      "opens_at": "2026-12-19T19:30:00+05:30",
+      "drift_seconds": 133,
+      "status": "pending",
+      "question_id": "q0252",
+      "run_id": "50496305919"
     }
   },
   "published_ids": [
