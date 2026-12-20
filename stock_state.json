@@ -3696,6 +3696,13 @@
       "event": "workflow_dispatch",
       "slot": null,
       "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-20T18:14:25.002104+00:00",
+      "run_id": "50661686158",
+      "event": "schedule",
+      "slot": null,
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [],
