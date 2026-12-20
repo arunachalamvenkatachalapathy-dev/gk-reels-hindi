@@ -1725,6 +1725,15 @@
       "destination_errors": {
         "instagram": "400 Client Error: Bad Request for url: https://graph.facebook.com/v20.0/17841422905620745/media"
       }
+    },
+    "2026-12-20:afternoon": {
+      "key": "2026-12-20:afternoon",
+      "slot": "afternoon",
+      "opens_at": "2026-12-20T19:30:00+05:30",
+      "drift_seconds": 203,
+      "status": "pending",
+      "question_id": "q0258",
+      "run_id": "50634810420"
     }
   },
   "published_ids": [
@@ -3661,6 +3670,18 @@
       "run_id": "50598653916",
       "event": "schedule",
       "slot": null,
+      "mode": "scheduled"
+    },
+    {
+      "at": "2026-12-20T14:03:22.503949+00:00",
+      "run_id": "50634810420",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2026-12-20:afternoon",
+        "slot": "afternoon",
+        "opens_at": "2026-12-20T19:30:00+05:30",
+        "drift_seconds": 203
+      },
       "mode": "scheduled"
     }
   ],
