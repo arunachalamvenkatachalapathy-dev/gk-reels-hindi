@@ -187,38 +187,57 @@ ENGLISH_KEYWORD_MAP = {
 }
 
 
+FILLER_PREFIX_HI = r'^(निम्नलिखित\s+में\s+से|निम्न\s+में\s+से|इनमें\s+से|निम्नलिखित)\s*'
+
+
 def format_smart_title_hi(q, day, slot, topic_name="सामान्य ज्ञान"):
     """
-    Bilingual Hybrid Titles: Combines Hindi curiosity hook + English search keyword + #shorts.
-    Guarantees title <= 68 characters, contains #shorts, and front-loads key concepts.
+    The Hindi title is the question itself, never a cut-down fragment pasted into
+    a template. Order: the question with the English topic keyword, then the
+    question alone, then the same question with the leading "निम्नलिखित में से"
+    filler removed, then a word-boundary shortening marked with an ellipsis.
+    The Hindi question carries the click, the English keyword carries the search.
     """
     q_text = clean_hindi_text(q.get("question", "").strip())
     entity = extract_core_entity_hi(q_text, fallback_topic=topic_name)
-
     en_keyword = ENGLISH_KEYWORD_MAP.get(topic_name, "Exam GK Quiz")
-    direct_q = re.sub(r'[\?।!]+$', '', q_text).strip()
-    is_direct_usable = len(direct_q) <= 38 and ("?" in q_text or "कौन" in q_text or "क्या" in q_text or "कहाँ" in q_text or "कब" in q_text)
 
-    templates = [
-        f"{entity} का सच! 😱 {en_keyword} #shorts",
-        f"{direct_q}? ❌ {en_keyword} #shorts" if is_direct_usable else f"{entity} महत्वपूर्ण सवाल! 🎯 {en_keyword} #shorts",
-        f"{entity} आज का GK सवाल 🔥 {en_keyword} #shorts",
-        f"{entity} का सही उत्तर क्या है? ⚡ {en_keyword} #shorts",
-        f"{entity} स्पेशल क्विज! 🧠 {en_keyword} #shorts",
-        f"{entity} क्या आप जानते हैं? 🤔 {en_keyword} #shorts",
-        f"{entity} बार-बार पूछा गया! 🎯 {en_keyword} #shorts",
-    ]
+    direct_q = re.sub(r'\s*[।!]+\s*$', '', q_text.strip()).strip()
+    if not direct_q:
+        return f"{en_keyword} Important MCQs #shorts", entity
 
-    idx = (day * 3 + slot) % len(templates)
-    title = templates[idx]
-    if len(title) > 68:
-        title = f"{entity} का सच! {en_keyword} #shorts"
-        if len(title) > 68:
-            title = f"{entity} | {en_keyword} #shorts"
-            if len(title) > 68:
-                title = f"{en_keyword} Important MCQs #shorts"
+    def _fit(question_text):
+        for cand in (
+            f"{question_text} | {en_keyword} #shorts",
+            f"{question_text} #shorts",
+            f"{question_text}#shorts",
+        ):
+            if len(cand) <= 68:
+                return cand
+        return None
 
-    return title, entity
+    fitted = _fit(direct_q)
+    if fitted:
+        return fitted, entity
+
+    trimmed_q = re.sub(FILLER_PREFIX_HI, '', direct_q).strip()
+    if trimmed_q and trimmed_q != direct_q:
+        fitted = _fit(trimmed_q)
+        if fitted:
+            return fitted, entity
+
+    # Still longer than the mobile limit: shorten at a word boundary, drop a
+    # trailing postposition so the cut does not hang, and mark it with an ellipsis.
+    budget = 68 - len("… #shorts")
+    kept = ""
+    for word in direct_q.split():
+        if len(kept + " " + word) > budget:
+            break
+        kept = (kept + " " + word).strip()
+    kept = re.sub(r'\s+(का|के|की|में|से|को|पर|ने|द्वारा|है|हैं|था|थी|थे|और)$', '', kept).strip()
+    if len(kept) >= 25:
+        return f"{kept}… #shorts", entity
+    return f"{en_keyword} Important MCQs #shorts", entity
 
 
 def audit_recent_performance(yt_client, published_history=None):
