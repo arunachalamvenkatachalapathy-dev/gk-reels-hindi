@@ -1,0 +1,51 @@
+name: Hindi bank text repair
+on:
+  push:
+    branches: [hi-title-and-bank-fix]
+    paths:
+      - ".github/workflows/hi_bank_text_repair.yml"
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: hi-title-and-bank-fix
+      - name: Repair words split by stray spaces
+        run: |
+          python3 - <<"PY"
+          import io, re
+          path = "data/questions_hi.json"
+          text = io.open(path, encoding="utf-8").read()
+          fixes = [
+              (r"स्थि\s+त", "स्थित"),
+              (r"मुस्लि\s+म", "मुस्लिम"),
+              (r"क्रि\s+केट", "क्रिकेट"),
+              (r"प्रक्रि\s+या", "प्रक्रिया"),
+              (r"कैस्पि\s+यन", "कैस्पियन"),
+              (r"बाल्टि\s+क", "बाल्टिक"),
+              (r"अस्ति\s+त्व", "अस्तित्व"),
+              (r"शक्ति\s+याँ", "शक्तियाँ"),
+              (r"अन्ति\s+म", "अन्तिम"),
+              (r"संबंधि(?!त)", "संबंधित"),
+              (r"न्यायलय", "न्यायालय"),
+              (r"स्थपना", "स्थापना"),
+              (r"सूत्रपात्र", "सूत्रपात"),
+          ]
+          total = 0
+          for pat, rep in fixes:
+              text, n = re.subn(pat, rep, text)
+              total += n
+          io.open(path, "w", encoding="utf-8", newline="").write(text)
+          print("replacements:", total)
+          PY
+      - name: Commit the repair
+        run: |
+          git config user.name "gk-publisher-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/questions_hi.json
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "Hindi bank: repair words split by stray spaces"
+          git push origin HEAD:hi-title-and-bank-fix
