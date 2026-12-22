@@ -1,0 +1,41 @@
+name: Hindi retitle broken titles
+on:
+  push:
+    branches: [arunachalamvenkatachalapathy-dev-patch-25]
+    paths:
+      - ".github/workflows/hi_retitle_titles.yml"
+permissions:
+  contents: write
+jobs:
+  retitle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: arunachalamvenkatachalapathy-dev-patch-25
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install requirements
+        run: pip install -r requirements.txt
+      - name: Load published state
+        run: |
+          git fetch origin hi-stock-publication-state:refs/remotes/origin/hi-stock-publication-state
+          git show origin/hi-stock-publication-state:stock_state.json > /tmp/stock_state.json
+      - name: Retitle batch
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          RETITLE_LIMIT: "100"
+          RETITLE_PAUSE: "1.2"
+        run: python scripts/hi_retitle_titles.py /tmp/stock_state.json
+      - name: Commit the report
+        if: always()
+        run: |
+          git config user.name "gk-publisher-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add retitle_report.json
+          if git diff --cached --quiet; then echo "no report change"; exit 0; fi
+          git commit -m "Report: Hindi title retitle batch"
+          git push origin HEAD:arunachalamvenkatachalapathy-dev-patch-25
