@@ -122,6 +122,7 @@ def main():
         "no_question": [],
         "other_form": [],
         "changes": [],
+        "pending": [],
         "errors": [],
         "quota_stop": False,
     }
@@ -162,6 +163,14 @@ def main():
             body_snippet["defaultLanguage"] = snippet["defaultLanguage"]
         if snippet.get("defaultAudioLanguage"):
             body_snippet["defaultAudioLanguage"] = snippet["defaultAudioLanguage"]
+        report["pending"].append({
+            "video_id": video_id,
+            "question_id": meta.get("question_id"),
+            "slot": meta.get("slot"),
+            "old_title": snippet.get("title"),
+            "new_title": title,
+            "question": question,
+        })
         try:
             youtube.videos().update(part="snippet", body={"id": video_id, "snippet": body_snippet}).execute()
         except HttpError as exc:
