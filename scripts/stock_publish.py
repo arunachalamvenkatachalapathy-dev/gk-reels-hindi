@@ -22,6 +22,81 @@ MANIFEST_NAME = re.compile(r"^(q\d{4})_seo_manifest\.json$")
 QID = re.compile(r"^q(\d{4})$")
 DRIVE_SCOPE = ["https://www.googleapis.com/auth/drive.readonly"]
 
+# A manifest title is "broken" when the old title builder cut the question down to
+# a fragment and pasted it into a template. Those titles must not go out again.
+FRAGMENT_SUFFIXES = (
+    r" का सच! 😱 .*#shorts$",
+    r" महत्वपूर्ण सवाल! 🎯 .*#shorts$",
+    r" आज का GK सवाल 🔥 .*#shorts$",
+    r" का सही उत्तर क्या है\? ⚡ .*#shorts$",
+    r" स्पेशल क्विज! 🧠 .*#shorts$",
+    r" क्या आप जानते हैं\? 🤔 .*#shorts$",
+    r" बार-बार पूछा गया! 🎯 .*#shorts$",
+    r" का सच! .*#shorts$",
+    r" \| .*#shorts$",
+)
+
+
+def manifest_question(seo, meta):
+    """The question the card was built from, taken from the manifest itself."""
+    for source in (meta, seo):
+        if isinstance(source, dict):
+            value = source.get("question")
+            if isinstance(value, str) and value.strip():
+                return value.strip()
+    for line in (seo.get("description") or "").splitlines():
+        line = line.strip()
+        if line.startswith("❓"):
+            return line.lstrip("❓").strip()
+    return None
+
+
+def is_fragment_title(title, question):
+    """True when the title is a cut-down piece of the question, not the question."""
+    import re as _re
+    raw = (question or "").strip()
+    if not raw:
+        return False
+    clean = raw
+    try:
+        from seo_agent import clean_hindi_text
+        clean = clean_hindi_text(raw).strip()
+    except Exception:
+        pass
+    for pattern in FRAGMENT_SUFFIXES:
+        match = _re.search(pattern, title or "")
+        if not match:
+            continue
+        prefix = (title or "")[: match.start()].strip()
+        if not prefix:
+            return False
+        for candidate in (raw, clean):
+            stem = _re.sub(r"[\s?।!]+$", "", candidate)
+            if stem.startswith(prefix) and len(prefix) < len(stem):
+                return True
+        return False
+    return False
+
+
+def repaired_title(title, seo, meta):
+    """Rebuild a fragment title from the manifest's own question. Never invents one."""
+    question = manifest_question(seo, meta)
+    if not question or not is_fragment_title(title, question):
+        return title
+    try:
+        from seo_agent import clean_hindi_text, detect_topic_hi, format_smart_title_hi
+        clean = clean_hindi_text(question)
+        topic, _tags, _hashtags = detect_topic_hi(clean)
+        candidate, _entity = format_smart_title_hi({"question": question}, 1, 1, topic)
+    except Exception as exc:
+        print("Title repair skipped:", redact(exc)[:200])
+        return title
+    if not candidate or len(candidate) > 100 or "<" in candidate or ">" in candidate:
+        return title
+    print("Title repaired:", title, "->", candidate)
+    return candidate
+
+
 
 def load(p):
     return json.loads(Path(p).read_text())
@@ -366,6 +441,7 @@ def main():
         if not title.strip() or len(title) > 100:
             state.setdefault("skipped_external", []).append({"question_id": qid, "reason": "invalid title", "at": now.isoformat()})
             continue
+        title = repaired_title(title, seo, meta)
         if title in known_titles:
             state.setdefault("skipped_external", []).append({"question_id": qid, "reason": "title already on channel", "at": now.isoformat()})
             continue
@@ -376,20 +452,20 @@ def main():
         payload = download_file(drive, video_item["id"])
         if len(payload) < 100000:
             raise ValueError(f"Stock video suspiciously small for {qid}")
-        chosen = (qid, seo, payload)
+        chosen = (qid, seo, payload, title)
         break
     if not chosen:
         persist(sd, state, config, "Record Hindi stock slot with all candidates skipped")
         print("No eligible stock candidate")
         return
 
-    qid, seo, payload = chosen
+    qid, seo, payload, upload_title = chosen
     video_path = work / (qid + ".mp4")
     video_path.write_bytes(payload)
     state["slots"][slot["key"]] = dict(slot, status="pending", question_id=qid, run_id=os.getenv("GITHUB_RUN_ID"))
     persist(sd, state, config, "Reserve exact Hindi stock asset before external upload")
     try:
-        receipt = upload_short(str(video_path), seo["title"], seo.get("description", ""), tags=seo.get("tags"))
+        receipt = upload_short(str(video_path), upload_title, seo.get("description", ""), tags=seo.get("tags"))
     except Exception:
         state["slots"][slot["key"]]["status"] = "ambiguous"
         persist(sd, state, config, "Hold uncertain Hindi stock upload for reconciliation")
