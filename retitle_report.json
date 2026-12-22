@@ -1,0 +1,427 @@
+{
+ "published_videos": 101,
+ "readable": 101,
+ "broken_titles": 85,
+ "retitled": 0,
+ "failed": 85,
+ "skipped_limit": 0,
+ "no_question": [],
+ "other_form": [
+  {
+   "video_id": "txocT8qZTuc",
+   "question_id": "q0107",
+   "title": "भारत गणतंत्र कब बना? ❌ Exam GK Quiz #shorts",
+   "question": "भारत गणतंत्र कब बना?"
+  },
+  {
+   "video_id": "SkT7LKmPkFM",
+   "question_id": "q0123",
+   "title": "सुंदरबन किस नदी-डेल्टा में बना है? ❌ Geography GK #shorts",
+   "question": "सुंदरबन किस नदी-डेल्टा में बना है?"
+  },
+  {
+   "video_id": "FF89CC6ZKhk",
+   "question_id": "q0131",
+   "title": "पहली बैठक के अस्थायी अध्यक्ष कौन थे? ❌ Exam GK Quiz #shorts",
+   "question": "पहली बैठक के अस्थायी अध्यक्ष कौन थे?"
+  },
+  {
+   "video_id": "02GJ74HfCGE",
+   "question_id": "q0151",
+   "title": "सिकंदर ने भारत पर कब आक्रमण किया? ❌ Exam GK Quiz #shorts",
+   "question": "सिकंदर ने भारत पर कब आक्रमण किया?"
+  },
+  {
+   "video_id": "KfyEIjuUNbw",
+   "question_id": "q0162",
+   "title": "पहला वायसराय कौन था? ❌ Modern History GK #shorts",
+   "question": "पहला वायसराय कौन था?"
+  },
+  {
+   "video_id": "IjT7KA008fA",
+   "question_id": "q0169",
+   "title": "ISO का मुख्यालय कहाँ है? ❌ Exam GK Quiz #shorts",
+   "question": "ISO का मुख्यालय कहाँ है?"
+  },
+  {
+   "video_id": "9n2f4uBSwTI",
+   "question_id": "q0182",
+   "title": "कोटोपैक्सी ज्वालामुखी किस देश में है? ❌ Exam GK Quiz #shorts",
+   "question": "कोटोपैक्सी ज्वालामुखी किस देश में है?"
+  },
+  {
+   "video_id": "Z_3qbQpkNfo",
+   "question_id": "q0209",
+   "title": "महमूद गजनवी किस वंश का था? ❌ Exam GK Quiz #shorts",
+   "question": "महमूद गजनवी किस वंश का था?"
+  },
+  {
+   "video_id": "o1BPcOMw_zw",
+   "question_id": "q0217",
+   "title": "असम की राजधानी कौन सी है? ❌ Exam GK Quiz #shorts",
+   "question": "असम की राजधानी कौन सी है?"
+  },
+  {
+   "video_id": "epZf6BuS_4A",
+   "question_id": "q0229",
+   "title": "नीति आयोग का गठन किस वर्ष हुआ? ❌ Economy GK #shorts",
+   "question": "नीति आयोग का गठन किस वर्ष हुआ?"
+  },
+  {
+   "video_id": "VQplcXRVFUc",
+   "question_id": "q0236",
+   "title": "किस राज्य में समान नागरिक संहिता है? ❌ Exam GK Quiz #shorts",
+   "question": "किस राज्य में समान नागरिक संहिता है?"
+  },
+  {
+   "video_id": "naFuTbKfuXw",
+   "question_id": "q0255",
+   "title": "भारत में NHRC की स्थापना कब हुई? ❌ Exam GK Quiz #shorts",
+   "question": "भारत में NHRC की स्थापना कब हुई?"
+  }
+ ],
+ "changes": [],
+ "errors": [
+  {
+   "video_id": "0bOrK3EKSNA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "y3hkxtvourc",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "xmwoI4YNvtA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "U1dhajQ2b7Y",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "s1KDMQyK3Ao",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Wl3A6nCAFoA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "kFjeM5fS80o",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "mAfuvOjHETA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "MJAF6QRxm2k",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "QZKVIV2yEE8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "96r2Fx39xlQ",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "CHLmVGpjBxs",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "uU7D6dPx9qo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "xt3P-YT34Wo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "StLb6m_8Brc",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "CgaMJDH0ZLE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "P0pkbPFxIf4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "De6posYMuUY",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "ZqCb3_TqwLQ",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Z1IaU2cSGKA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "m4MbpyGTTsY",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "HqHtk6MqWI8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "I-AUOSL_V-Y",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "dpg3VyQOI2M",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "2qScyYZ5czY",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "7XYXQoOoDZ4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "T_TqL3q_w1c",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "rnxOFQt2yI4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "bbXUU--cwfk",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "iA_0tsWmX8E",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "JjRBOtLWZB0",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "VRgcr3DAeVM",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "PToEJ1k5amI",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "3-p2ffdaiDY",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "gNNXbThhkE0",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "rx3fMxBQA3g",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "BdX2h5kAPuo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "_KtOU3dZoyg",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "g57u5NwJ6LU",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "bnd61OuLHeo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "3PRUwnCclyk",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "4hDUOuJLxFw",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "yvTXWiTuyvA",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "d59Nq0leUy8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "IswCxH1TRys",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "PUd4iEy9DHo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "fsQFP3eETww",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "9o77-ZnOT4c",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "docEQ7PpYu0",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "-51B48c_hR4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "dRjoVUkFmqE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "7kJa9AtZ8lE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "irrQIxNFU8c",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "aPU7uSuqrPo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "CDtHY5f6e5A",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "2BPiQ7GRu00",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "fBvHEpuyvBI",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "aZyNII06ZeE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "zuTEo0oCmvM",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "chHyUaBIYZ4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "PHAGjobqjx8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "3yTfUQQF8NY",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "tC6kjLXPLTI",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "c9X0WD8QVrE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "nhweJ_3ahk4",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "RYxsYKWvXRc",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Qw5K_ViKCAI",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "B_rpLi-gfNE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "hZAPKfdIkWc",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Ozv6PKZJrbM",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "T82jv1zvH_U",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Aa_4iQvHaW8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "4uOxEa7p6xo",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "TCIUUgSzq7A",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "aYhOYTqD0QE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "IKDNquPMaao",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "YZuS8EyEAJU",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "menuTOEjhhw",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "zAQwU4ufd6A",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "_evDu9Kb060",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "Ufjh3SHPsU8",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "NG3vLSEXlgM",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "zIWxUFK7U3I",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "nsX_0TwxMGE",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  },
+  {
+   "video_id": "xF8xYEhvEOc",
+   "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/videos?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">"
+  }
+ ],
+ "quota_stop": false
+}
