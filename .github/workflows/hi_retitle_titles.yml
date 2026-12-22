@@ -1,4 +1,5 @@
 name: Hindi retitle broken titles
+# batch 2: record the full list of broken titles before updating
 on:
   push:
     branches: [arunachalamvenkatachalapathy-dev-patch-25]
