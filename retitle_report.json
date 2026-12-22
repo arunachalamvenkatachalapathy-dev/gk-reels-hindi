@@ -81,6 +81,688 @@
   }
  ],
  "changes": [],
+ "pending": [
+  {
+   "video_id": "0bOrK3EKSNA",
+   "question_id": "q0098",
+   "slot": "manual:2026-11-02",
+   "old_title": "पारंपरिक रूप से पुराणों स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "पारंपरिक रूप से पुराणों की संख्या कितनी है? | Exam GK Quiz #shorts",
+   "question": "पारंपरिक रूप से पुराणों की संख्या कितनी है?"
+  },
+  {
+   "video_id": "y3hkxtvourc",
+   "question_id": "q0101",
+   "slot": "2026-11-02:afternoon",
+   "old_title": "योग दर्शन के प्रतिपादक क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "योग दर्शन के प्रतिपादक कौन माने जाते हैं? | Exam GK Quiz #shorts",
+   "question": "योग दर्शन के प्रतिपादक कौन माने जाते हैं?"
+  },
+  {
+   "video_id": "xmwoI4YNvtA",
+   "question_id": "q0106",
+   "slot": "2026-11-03:morning",
+   "old_title": "संयुक्त बैठक की अध्यक्षता का सच! 😱 Economy GK #shorts",
+   "new_title": "संयुक्त बैठक की अध्यक्षता कौन करता है? | Economy GK #shorts",
+   "question": "संयुक्त बैठक की अध्यक्षता कौन करता है?"
+  },
+  {
+   "video_id": "U1dhajQ2b7Y",
+   "question_id": "q0108",
+   "slot": "2026-11-04:morning",
+   "old_title": "मौलिक कर्तव्य संविधान का सच! Indian Polity GK #shorts",
+   "new_title": "मौलिक कर्तव्य संविधान में किस वर्ष जोड़े गए? #shorts",
+   "question": "मौलिक कर्तव्य संविधान में किस वर्ष जोड़े गए?"
+  },
+  {
+   "video_id": "s1KDMQyK3Ao",
+   "question_id": "q0113",
+   "slot": "2026-11-04:afternoon",
+   "old_title": "राष्ट्रपति अपना त्यागपत्र स्पेशल क्विज! 🧠 Indian Polity GK #shorts",
+   "new_title": "राष्ट्रपति अपना त्यागपत्र किसे देते हैं? | Indian Polity GK #shorts",
+   "question": "राष्ट्रपति अपना त्यागपत्र किसे देते हैं?"
+  },
+  {
+   "video_id": "Wl3A6nCAFoA",
+   "question_id": "q0114",
+   "slot": "2026-11-05:morning",
+   "old_title": "संविधान की किस अनुसूची बार-बार पूछा गया! 🎯 Indian Polity GK #shorts",
+   "new_title": "संविधान की किस अनुसूची में भाषाओं की सूची है? #shorts",
+   "question": "संविधान की किस अनुसूची में भाषाओं की सूची है?"
+  },
+  {
+   "video_id": "kFjeM5fS80o",
+   "question_id": "q0117",
+   "slot": "2026-11-06:morning",
+   "old_title": "संयुक्त राष्ट्र दिवस आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "संयुक्त राष्ट्र दिवस कब है? | Exam GK Quiz #shorts",
+   "question": "संयुक्त राष्ट्र दिवस कब है?"
+  },
+  {
+   "video_id": "mAfuvOjHETA",
+   "question_id": "q0120",
+   "slot": "2026-11-06:afternoon",
+   "old_title": "अंतर्राष्ट्रीय मुद्रा कोष का सच! Exam GK Quiz #shorts",
+   "new_title": "अंतर्राष्ट्रीय मुद्रा कोष का मुख्यालय कहाँ है? #shorts",
+   "question": "अंतर्राष्ट्रीय मुद्रा कोष का मुख्यालय कहाँ है?"
+  },
+  {
+   "video_id": "MJAF6QRxm2k",
+   "question_id": "q0121",
+   "slot": "2026-11-07:morning",
+   "old_title": "चंद्रमा पर पहला कदम क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "चंद्रमा पर पहला कदम किसने रखा? | Exam GK Quiz #shorts",
+   "question": "चंद्रमा पर पहला कदम किसने रखा?"
+  },
+  {
+   "video_id": "QZKVIV2yEE8",
+   "question_id": "q0122",
+   "slot": "2026-11-07:afternoon",
+   "old_title": "विश्व का सबसे बड़ा द्वीपसमूह का सच! Exam GK Quiz #shorts",
+   "new_title": "विश्व का सबसे बड़ा द्वीपसमूह देश कौन सा है? | Exam GK Quiz #shorts",
+   "question": "विश्व का सबसे बड़ा द्वीपसमूह देश कौन सा है?"
+  },
+  {
+   "video_id": "96r2Fx39xlQ",
+   "question_id": "q0124",
+   "slot": "2026-11-08:afternoon",
+   "old_title": "अर्जुन पुरस्कार पहली बार आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "अर्जुन पुरस्कार पहली बार किस वर्ष दिया गया? | Exam GK Quiz #shorts",
+   "question": "अर्जुन पुरस्कार पहली बार किस वर्ष दिया गया?"
+  },
+  {
+   "video_id": "CHLmVGpjBxs",
+   "question_id": "q0125",
+   "slot": "2026-11-09:morning",
+   "old_title": "ईरानी कप किस खेल से जुड़ा स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "ईरानी कप किस खेल से जुड़ा है? | Exam GK Quiz #shorts",
+   "question": "ईरानी कप किस खेल से जुड़ा है?"
+  },
+  {
+   "video_id": "uU7D6dPx9qo",
+   "question_id": "q0126",
+   "slot": "2026-11-09:afternoon",
+   "old_title": "संयुक्त राष्ट्र सुरक्षा क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "संयुक्त राष्ट्र सुरक्षा परिषद में कितने सदस्य हैं? #shorts",
+   "question": "संयुक्त राष्ट्र सुरक्षा परिषद में कितने सदस्य हैं?"
+  },
+  {
+   "video_id": "xt3P-YT34Wo",
+   "question_id": "q0130",
+   "slot": "2026-11-10:morning",
+   "old_title": "संविधान कब अपनाया का सच! 😱 Indian Polity GK #shorts",
+   "new_title": "संविधान कब अपनाया गया? | Indian Polity GK #shorts",
+   "question": "संविधान कब अपनाया गया?"
+  },
+  {
+   "video_id": "StLb6m_8Brc",
+   "question_id": "q0132",
+   "slot": "2026-11-11:morning",
+   "old_title": "संविधान सभा की पहली बैठक का सच! Indian Polity GK #shorts",
+   "new_title": "संविधान सभा की पहली बैठक किस शहर में हुई? | Indian Polity GK #shorts",
+   "question": "संविधान सभा की पहली बैठक किस शहर में हुई?"
+  },
+  {
+   "video_id": "CgaMJDH0ZLE",
+   "question_id": "q0133",
+   "slot": "2026-11-11:afternoon",
+   "old_title": "भारत की आजादी के समय ब्रिटेन स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "भारत की आजादी के समय ब्रिटेन में किसकी सरकार थी? #shorts",
+   "question": "भारत की आजादी के समय ब्रिटेन में किसकी सरकार थी?"
+  },
+  {
+   "video_id": "P0pkbPFxIf4",
+   "question_id": "q0135",
+   "slot": "2026-11-12:morning",
+   "old_title": "मार्ले-मिंटो सुधार बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "मार्ले-मिंटो सुधार किस वर्ष लागू हुए? | Exam GK Quiz #shorts",
+   "question": "मार्ले-मिंटो सुधार किस वर्ष लागू हुए?"
+  },
+  {
+   "video_id": "De6posYMuUY",
+   "question_id": "q0136",
+   "slot": "2026-11-12:afternoon",
+   "old_title": "रेगुलेटिंग एक्ट का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "रेगुलेटिंग एक्ट किस वर्ष पारित हुआ? | Exam GK Quiz #shorts",
+   "question": "रेगुलेटिंग एक्ट किस वर्ष पारित हुआ?"
+  },
+  {
+   "video_id": "ZqCb3_TqwLQ",
+   "question_id": "q0137",
+   "slot": "2026-11-13:morning",
+   "old_title": "सबसे लंबा लिखित संविधान आज का GK सवाल 🔥 Indian Polity GK #shorts",
+   "new_title": "सबसे लंबा लिखित संविधान किस देश का है? | Indian Polity GK #shorts",
+   "question": "सबसे लंबा लिखित संविधान किस देश का है?"
+  },
+  {
+   "video_id": "Z1IaU2cSGKA",
+   "question_id": "q0142",
+   "slot": "2026-11-13:afternoon",
+   "old_title": "भारत का केंद्रीय बैंक का सही उत्तर क्या है? ⚡ Economy GK #shorts",
+   "new_title": "भारत का केंद्रीय बैंक कौन सा है? | Economy GK #shorts",
+   "question": "भारत का केंद्रीय बैंक कौन सा है?"
+  },
+  {
+   "video_id": "m4MbpyGTTsY",
+   "question_id": "q0143",
+   "slot": "2026-11-14:morning",
+   "old_title": "राष्ट्रीय विकास परिषद क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "राष्ट्रीय विकास परिषद का अध्यक्ष कौन होता है? | Exam GK Quiz #shorts",
+   "question": "राष्ट्रीय विकास परिषद का अध्यक्ष कौन होता है?"
+  },
+  {
+   "video_id": "HqHtk6MqWI8",
+   "question_id": "q0144",
+   "slot": "2026-11-14:afternoon",
+   "old_title": "14 बैंकों का राष्ट्रीयकरण बार-बार पूछा गया! 🎯 Economy GK #shorts",
+   "new_title": "14 बैंकों का राष्ट्रीयकरण कब हुआ? | Economy GK #shorts",
+   "question": "14 बैंकों का राष्ट्रीयकरण कब हुआ?"
+  },
+  {
+   "video_id": "I-AUOSL_V-Y",
+   "question_id": "q0145",
+   "slot": "2026-11-15:morning",
+   "old_title": "भारत का वित्तीय वर्ष महत्वपूर्ण सवाल! 🎯 Exam GK Quiz #shorts",
+   "new_title": "भारत का वित्तीय वर्ष कब से कब तक चलता है? | Exam GK Quiz #shorts",
+   "question": "भारत का वित्तीय वर्ष कब से कब तक चलता है?"
+  },
+  {
+   "video_id": "dpg3VyQOI2M",
+   "question_id": "q0146",
+   "slot": "2026-11-15:afternoon",
+   "old_title": "गरीबी के कुचक्र की व्याख्या आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "गरीबी के कुचक्र की व्याख्या किसने की? | Exam GK Quiz #shorts",
+   "question": "गरीबी के कुचक्र की व्याख्या किसने की?"
+  },
+  {
+   "video_id": "2qScyYZ5czY",
+   "question_id": "q0147",
+   "slot": "2026-11-16:morning",
+   "old_title": "ऋग्वेद में पुरंदर शब्द स्पेशल क्विज! 🧠 Ancient History GK #shorts",
+   "new_title": "ऋग्वेद में पुरंदर शब्द किस देवता के लिए है? #shorts",
+   "question": "ऋग्वेद में पुरंदर शब्द किस देवता के लिए है?"
+  },
+  {
+   "video_id": "7XYXQoOoDZ4",
+   "question_id": "q0149",
+   "slot": "2026-11-16:afternoon",
+   "old_title": "गायत्री मंत्र की रचना क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "गायत्री मंत्र की रचना का श्रेय किसे है? | Exam GK Quiz #shorts",
+   "question": "गायत्री मंत्र की रचना का श्रेय किसे है?"
+  },
+  {
+   "video_id": "T_TqL3q_w1c",
+   "question_id": "q0150",
+   "slot": "2026-11-17:morning",
+   "old_title": "हड़प्पावासियों ने दुनिया का सच! 😱 Ancient History GK #shorts",
+   "new_title": "हड़प्पावासियों ने दुनिया में सबसे पहले किसे उगाया? #shorts",
+   "question": "हड़प्पावासियों ने दुनिया में सबसे पहले किसे उगाया?"
+  },
+  {
+   "video_id": "rnxOFQt2yI4",
+   "question_id": "q0152",
+   "slot": "2026-11-18:morning",
+   "old_title": "वैशाली में पहला गणराज्य का सही उत्तर क्या है? ⚡ Exam GK Quiz #shorts",
+   "new_title": "वैशाली में पहला गणराज्य किस वंश से जुड़ा है? | Exam GK Quiz #shorts",
+   "question": "वैशाली में पहला गणराज्य किस वंश से जुड़ा है?"
+  },
+  {
+   "video_id": "bbXUU--cwfk",
+   "question_id": "q0153",
+   "slot": "2026-11-18:afternoon",
+   "old_title": "विक्रमशिला विश्वविद्यालय स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "विक्रमशिला विश्वविद्यालय किस राजा ने बनवाया? | Exam GK Quiz #shorts",
+   "question": "विक्रमशिला विश्वविद्यालय किस राजा ने बनवाया?"
+  },
+  {
+   "video_id": "iA_0tsWmX8E",
+   "question_id": "q0154",
+   "slot": "2026-11-19:morning",
+   "old_title": "महावीर की माता का नाम बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "महावीर की माता का नाम क्या था? | Exam GK Quiz #shorts",
+   "question": "महावीर की माता का नाम क्या था?"
+  },
+  {
+   "video_id": "JjRBOtLWZB0",
+   "question_id": "q0157",
+   "slot": "2026-11-19:afternoon",
+   "old_title": "बाणभट्ट किस सम्राट के दरबारी का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "बाणभट्ट किस सम्राट के दरबारी कवि थे? | Exam GK Quiz #shorts",
+   "question": "बाणभट्ट किस सम्राट के दरबारी कवि थे?"
+  },
+  {
+   "video_id": "VRgcr3DAeVM",
+   "question_id": "q0158",
+   "slot": "2026-11-20:morning",
+   "old_title": "दुनिया की सबसे ऊँची मूर्ति आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "दुनिया की सबसे ऊँची मूर्ति कौन सी है? | Exam GK Quiz #shorts",
+   "question": "दुनिया की सबसे ऊँची मूर्ति कौन सी है?"
+  },
+  {
+   "video_id": "PToEJ1k5amI",
+   "question_id": "q0159",
+   "slot": "2026-11-20:afternoon",
+   "old_title": "एवरेस्ट पर चढ़ने वाली पहली का सच! Exam GK Quiz #shorts",
+   "new_title": "एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला कौन हैं? #shorts",
+   "question": "एवरेस्ट पर चढ़ने वाली पहली भारतीय महिला कौन हैं?"
+  },
+  {
+   "video_id": "3-p2ffdaiDY",
+   "question_id": "q0160",
+   "slot": "2026-11-21:morning",
+   "old_title": "भारत की पहली महिला राज्यपाल का सच! Exam GK Quiz #shorts",
+   "new_title": "भारत की पहली महिला राज्यपाल कौन थीं? | Exam GK Quiz #shorts",
+   "question": "भारत की पहली महिला राज्यपाल कौन थीं?"
+  },
+  {
+   "video_id": "gNNXbThhkE0",
+   "question_id": "q0161",
+   "slot": "2026-11-21:afternoon",
+   "old_title": "नोबेल पुरस्कार पाने वाले बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "नोबेल पुरस्कार पाने वाले पहले भारतीय कौन थे? | Exam GK Quiz #shorts",
+   "question": "नोबेल पुरस्कार पाने वाले पहले भारतीय कौन थे?"
+  },
+  {
+   "video_id": "rx3fMxBQA3g",
+   "question_id": "q0163",
+   "slot": "2026-11-22:afternoon",
+   "old_title": "फासीवाद का जनक आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "फासीवाद का जनक कौन है? | Exam GK Quiz #shorts",
+   "question": "फासीवाद का जनक कौन है?"
+  },
+  {
+   "video_id": "BdX2h5kAPuo",
+   "question_id": "q0164",
+   "slot": "2026-11-23:morning",
+   "old_title": "फ्रांस की क्रांति स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "फ्रांस की क्रांति किस वर्ष शुरू हुई? | Exam GK Quiz #shorts",
+   "question": "फ्रांस की क्रांति किस वर्ष शुरू हुई?"
+  },
+  {
+   "video_id": "_KtOU3dZoyg",
+   "question_id": "q0166",
+   "slot": "2026-11-23:afternoon",
+   "old_title": "क्षेत्रीय ग्रामीण बैंक क्या आप जानते हैं? 🤔 Economy GK #shorts",
+   "new_title": "क्षेत्रीय ग्रामीण बैंक किस वर्ष बने? | Economy GK #shorts",
+   "question": "क्षेत्रीय ग्रामीण बैंक किस वर्ष बने?"
+  },
+  {
+   "video_id": "g57u5NwJ6LU",
+   "question_id": "q0168",
+   "slot": "2026-11-24:morning",
+   "old_title": "भारत में आर्थिक उदारीकरण का सच! 😱 Economy GK #shorts",
+   "new_title": "भारत में आर्थिक उदारीकरण कब शुरू हुआ? | Economy GK #shorts",
+   "question": "भारत में आर्थिक उदारीकरण कब शुरू हुआ?"
+  },
+  {
+   "video_id": "bnd61OuLHeo",
+   "question_id": "q0170",
+   "slot": "2026-11-25:morning",
+   "old_title": "भारत का पहला उपभोक्ता का सही उत्तर क्या है? ⚡ Exam GK Quiz #shorts",
+   "new_title": "भारत का पहला उपभोक्ता संरक्षण अधिनियम कब बना? | Exam GK Quiz #shorts",
+   "question": "भारत का पहला उपभोक्ता संरक्षण अधिनियम कब बना?"
+  },
+  {
+   "video_id": "3PRUwnCclyk",
+   "question_id": "q0172",
+   "slot": "2026-11-25:afternoon",
+   "old_title": "सूर्य से सबसे दूर स्पेशल क्विज! 🧠 Science GK #shorts",
+   "new_title": "सूर्य से सबसे दूर कौन सा ग्रह है? | Science GK #shorts",
+   "question": "सूर्य से सबसे दूर कौन सा ग्रह है?"
+  },
+  {
+   "video_id": "4hDUOuJLxFw",
+   "question_id": "q0174",
+   "slot": "2026-11-26:afternoon",
+   "old_title": "किन दो ग्रहों का कोई उपग्रह का सच! 😱 Science GK #shorts",
+   "new_title": "किन दो ग्रहों का कोई उपग्रह नहीं है? | Science GK #shorts",
+   "question": "किन दो ग्रहों का कोई उपग्रह नहीं है?"
+  },
+  {
+   "video_id": "yvTXWiTuyvA",
+   "question_id": "q0178",
+   "slot": "2026-11-27:morning",
+   "old_title": "ग्रीनविच किस देश आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "ग्रीनविच किस देश में है? | Exam GK Quiz #shorts",
+   "question": "ग्रीनविच किस देश में है?"
+  },
+  {
+   "video_id": "d59Nq0leUy8",
+   "question_id": "q0179",
+   "slot": "2026-11-27:afternoon",
+   "old_title": "कोयला किस प्रकार की चट्टान का सच! Exam GK Quiz #shorts",
+   "new_title": "कोयला किस प्रकार की चट्टान में मिलता है? | Exam GK Quiz #shorts",
+   "question": "कोयला किस प्रकार की चट्टान में मिलता है?"
+  },
+  {
+   "video_id": "IswCxH1TRys",
+   "question_id": "q0180",
+   "slot": "2026-11-28:morning",
+   "old_title": "सबसे लंबी महाद्वीपीय क्या आप जानते हैं? 🤔 Geography GK #shorts",
+   "new_title": "सबसे लंबी महाद्वीपीय पर्वतमाला कौन सी है? | Geography GK #shorts",
+   "question": "सबसे लंबी महाद्वीपीय पर्वतमाला कौन सी है?"
+  },
+  {
+   "video_id": "PUd4iEy9DHo",
+   "question_id": "q0181",
+   "slot": "2026-11-28:afternoon",
+   "old_title": "वायुमंडल में लगभग 78 प्रतिशत का सच! Exam GK Quiz #shorts",
+   "new_title": "वायुमंडल में लगभग 78 प्रतिशत कौन सी गैस है? | Exam GK Quiz #shorts",
+   "question": "वायुमंडल में लगभग 78 प्रतिशत कौन सी गैस है?"
+  },
+  {
+   "video_id": "fsQFP3eETww",
+   "question_id": "q0184",
+   "slot": "2026-11-29:afternoon",
+   "old_title": "लक्षद्वीप की राजधानी आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "लक्षद्वीप की राजधानी कौन सी है? | Exam GK Quiz #shorts",
+   "question": "लक्षद्वीप की राजधानी कौन सी है?"
+  },
+  {
+   "video_id": "9o77-ZnOT4c",
+   "question_id": "q0185",
+   "slot": "2026-11-30:morning",
+   "old_title": "राष्ट्रीय खेल दिवस स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "राष्ट्रीय खेल दिवस किसके जन्मदिन पर मनाया जाता है? #shorts",
+   "question": "राष्ट्रीय खेल दिवस किसके जन्मदिन पर मनाया जाता है?"
+  },
+  {
+   "video_id": "docEQ7PpYu0",
+   "question_id": "q0186",
+   "slot": "2026-11-30:afternoon",
+   "old_title": "संविधान का कौन सा भाग भारत का सच! Indian Polity GK #shorts",
+   "new_title": "संविधान का कौन सा भाग भारत का मैग्नाकार्टा कहलाता है? #shorts",
+   "question": "संविधान का कौन सा भाग भारत का मैग्नाकार्टा कहलाता है?"
+  },
+  {
+   "video_id": "-51B48c_hR4",
+   "question_id": "q0188",
+   "slot": "2026-12-01:morning",
+   "old_title": "भारतीय सेना की उत्तरी कमान का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "भारतीय सेना की उत्तरी कमान का मुख्यालय कहाँ है? #shorts",
+   "question": "भारतीय सेना की उत्तरी कमान का मुख्यालय कहाँ है?"
+  },
+  {
+   "video_id": "dRjoVUkFmqE",
+   "question_id": "q0191",
+   "slot": "2026-12-01:afternoon",
+   "old_title": "सुरक्षा परिषद के अस्थायी महत्वपूर्ण सवाल! 🎯 Exam GK Quiz #shorts",
+   "new_title": "सुरक्षा परिषद के अस्थायी सदस्य का कार्यकाल कितना है? #shorts",
+   "question": "सुरक्षा परिषद के अस्थायी सदस्य का कार्यकाल कितना है?"
+  },
+  {
+   "video_id": "7kJa9AtZ8lE",
+   "question_id": "q0193",
+   "slot": "2026-12-02:morning",
+   "old_title": "भारत ने संघीय ढाँचा किस देश का सच! Exam GK Quiz #shorts",
+   "new_title": "भारत ने संघीय ढाँचा किस देश से लिया? | Exam GK Quiz #shorts",
+   "question": "भारत ने संघीय ढाँचा किस देश से लिया?"
+  },
+  {
+   "video_id": "irrQIxNFU8c",
+   "question_id": "q0194",
+   "slot": "2026-12-02:afternoon",
+   "old_title": "भारत की संसदीय प्रणाली स्पेशल क्विज! 🧠 Indian Polity GK #shorts",
+   "new_title": "भारत की संसदीय प्रणाली किस देश से प्रभावित है? #shorts",
+   "question": "भारत की संसदीय प्रणाली किस देश से प्रभावित है?"
+  },
+  {
+   "video_id": "aPU7uSuqrPo",
+   "question_id": "q0195",
+   "slot": "2026-12-03:morning",
+   "old_title": "नीति-निर्देशक तत्व किस देश बार-बार पूछा गया! 🎯 Science GK #shorts",
+   "new_title": "नीति-निर्देशक तत्व किस देश से लिए गए? | Science GK #shorts",
+   "question": "नीति-निर्देशक तत्व किस देश से लिए गए?"
+  },
+  {
+   "video_id": "CDtHY5f6e5A",
+   "question_id": "q0198",
+   "slot": "2026-12-03:afternoon",
+   "old_title": "मौलिक अधिकार संविधान का सच! 😱 Indian Polity GK #shorts",
+   "new_title": "मौलिक अधिकार संविधान के किस भाग में हैं? | Indian Polity GK #shorts",
+   "question": "मौलिक अधिकार संविधान के किस भाग में हैं?"
+  },
+  {
+   "video_id": "2BPiQ7GRu00",
+   "question_id": "q0203",
+   "slot": "2026-12-04:morning",
+   "old_title": "नंद वंश का अंतिम शासक आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "नंद वंश का अंतिम शासक कौन था? | Exam GK Quiz #shorts",
+   "question": "नंद वंश का अंतिम शासक कौन था?"
+  },
+  {
+   "video_id": "fBvHEpuyvBI",
+   "question_id": "q0204",
+   "slot": "2026-12-04:afternoon",
+   "old_title": "भारत का कुछ भाग जीतने वाला का सच! Exam GK Quiz #shorts",
+   "new_title": "भारत का कुछ भाग जीतने वाला पहला ईरानी शासक कौन था? #shorts",
+   "question": "भारत का कुछ भाग जीतने वाला पहला ईरानी शासक कौन था?"
+  },
+  {
+   "video_id": "aZyNII06ZeE",
+   "question_id": "q0207",
+   "slot": "2026-12-05:morning",
+   "old_title": "आजीवक संप्रदाय के संस्थापक क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "आजीवक संप्रदाय के संस्थापक कौन थे? | Exam GK Quiz #shorts",
+   "question": "आजीवक संप्रदाय के संस्थापक कौन थे?"
+  },
+  {
+   "video_id": "zuTEo0oCmvM",
+   "question_id": "q0208",
+   "slot": "2026-12-05:afternoon",
+   "old_title": "लोदी वंश का संस्थापक बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "लोदी वंश का संस्थापक कौन था? | Exam GK Quiz #shorts",
+   "question": "लोदी वंश का संस्थापक कौन था?"
+  },
+  {
+   "video_id": "chHyUaBIYZ4",
+   "question_id": "q0211",
+   "slot": "2026-12-06:afternoon",
+   "old_title": "मिहिरकुल किस समूह आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "मिहिरकुल किस समूह का था? | Exam GK Quiz #shorts",
+   "question": "मिहिरकुल किस समूह का था?"
+  },
+  {
+   "video_id": "PHAGjobqjx8",
+   "question_id": "q0214",
+   "slot": "2026-12-07:afternoon",
+   "old_title": "भीमबेटका किसके लिए प्रसिद्ध का सच! Exam GK Quiz #shorts",
+   "new_title": "भीमबेटका किसके लिए प्रसिद्ध है? | Exam GK Quiz #shorts",
+   "question": "भीमबेटका किसके लिए प्रसिद्ध है?"
+  },
+  {
+   "video_id": "3yTfUQQF8NY",
+   "question_id": "q0216",
+   "slot": "2026-12-08:morning",
+   "old_title": "बुद्ध ने पहला उपदेश का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "बुद्ध ने पहला उपदेश कहाँ दिया? | Exam GK Quiz #shorts",
+   "question": "बुद्ध ने पहला उपदेश कहाँ दिया?"
+  },
+  {
+   "video_id": "tC6kjLXPLTI",
+   "question_id": "q0218",
+   "slot": "2026-12-09:morning",
+   "old_title": "काली मिर्च का सबसे बड़ा का सही उत्तर क्या है? ⚡ Exam GK Quiz #shorts",
+   "new_title": "काली मिर्च का सबसे बड़ा उत्पादक राज्य कौन सा है? #shorts",
+   "question": "काली मिर्च का सबसे बड़ा उत्पादक राज्य कौन सा है?"
+  },
+  {
+   "video_id": "c9X0WD8QVrE",
+   "question_id": "q0220",
+   "slot": "2026-12-09:afternoon",
+   "old_title": "प्रच्छन्न बेरोजगारी मुख्यतः स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "प्रच्छन्न बेरोजगारी मुख्यतः किस क्षेत्र में होती है? #shorts",
+   "question": "प्रच्छन्न बेरोजगारी मुख्यतः किस क्षेत्र में होती है?"
+  },
+  {
+   "video_id": "nhweJ_3ahk4",
+   "question_id": "q0221",
+   "slot": "2026-12-10:morning",
+   "old_title": "भारत की राष्ट्रीय आय बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "भारत की राष्ट्रीय आय में सबसे अधिक योगदान किसका है? #shorts",
+   "question": "भारत की राष्ट्रीय आय में सबसे अधिक योगदान किसका है?"
+  },
+  {
+   "video_id": "RYxsYKWvXRc",
+   "question_id": "q0223",
+   "slot": "2026-12-10:afternoon",
+   "old_title": "शतरंज का जन्मदाता देश का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "शतरंज का जन्मदाता देश किसे माना जाता है? | Exam GK Quiz #shorts",
+   "question": "शतरंज का जन्मदाता देश किसे माना जाता है?"
+  },
+  {
+   "video_id": "Qw5K_ViKCAI",
+   "question_id": "q0224",
+   "slot": "2026-12-11:morning",
+   "old_title": "वॉलीबॉल की हर टीम में कोर्ट आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "वॉलीबॉल की हर टीम में कोर्ट पर कितने खिलाड़ी होते हैं? #shorts",
+   "question": "वॉलीबॉल की हर टीम में कोर्ट पर कितने खिलाड़ी होते हैं?"
+  },
+  {
+   "video_id": "B_rpLi-gfNE",
+   "question_id": "q0226",
+   "slot": "2026-12-11:afternoon",
+   "old_title": "यूरो कप किस खेल से जुड़ा का सच! Exam GK Quiz #shorts",
+   "new_title": "यूरो कप किस खेल से जुड़ा है? | Exam GK Quiz #shorts",
+   "question": "यूरो कप किस खेल से जुड़ा है?"
+  },
+  {
+   "video_id": "hZAPKfdIkWc",
+   "question_id": "q0227",
+   "slot": "2026-12-12:morning",
+   "old_title": "ओलंपिक कितने साल क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "ओलंपिक कितने साल में होता है? | Exam GK Quiz #shorts",
+   "question": "ओलंपिक कितने साल में होता है?"
+  },
+  {
+   "video_id": "Ozv6PKZJrbM",
+   "question_id": "q0228",
+   "slot": "2026-12-12:afternoon",
+   "old_title": "महात्मा बुद्ध बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "महात्मा बुद्ध को महापरिनिर्वाण कहाँ मिला? | Exam GK Quiz #shorts",
+   "question": "महात्मा बुद्ध को महापरिनिर्वाण कहाँ मिला?"
+  },
+  {
+   "video_id": "T82jv1zvH_U",
+   "question_id": "q0230",
+   "slot": "2026-12-13:afternoon",
+   "old_title": "अनुच्छेद 1 में भारत आज का GK सवाल 🔥 Indian Polity GK #shorts",
+   "new_title": "अनुच्छेद 1 में भारत क्या है? | Indian Polity GK #shorts",
+   "question": "अनुच्छेद 1 में भारत क्या है?"
+  },
+  {
+   "video_id": "Aa_4iQvHaW8",
+   "question_id": "q0232",
+   "slot": "2026-12-14:morning",
+   "old_title": "संशोधन किस अनुच्छेद स्पेशल क्विज! 🧠 Indian Polity GK #shorts",
+   "new_title": "संशोधन किस अनुच्छेद में है? | Indian Polity GK #shorts",
+   "question": "संशोधन किस अनुच्छेद में है?"
+  },
+  {
+   "video_id": "4uOxEa7p6xo",
+   "question_id": "q0234",
+   "slot": "2026-12-15:morning",
+   "old_title": "अवैध हिरासत में कौन सा रिट का सच! 😱 Exam GK Quiz #shorts",
+   "new_title": "अवैध हिरासत में कौन सा रिट मिलता है? | Exam GK Quiz #shorts",
+   "question": "अवैध हिरासत में कौन सा रिट मिलता है?"
+  },
+  {
+   "video_id": "TCIUUgSzq7A",
+   "question_id": "q0238",
+   "slot": "2026-12-16:morning",
+   "old_title": "संविधान में कल्याणकारी राज्य का सच! Indian Polity GK #shorts",
+   "new_title": "संविधान में कल्याणकारी राज्य का आदर्श कहाँ है? #shorts",
+   "question": "संविधान में कल्याणकारी राज्य का आदर्श कहाँ है?"
+  },
+  {
+   "video_id": "aYhOYTqD0QE",
+   "question_id": "q0241",
+   "slot": "2026-12-16:afternoon",
+   "old_title": "मुजिरिस किस राज्य का प्रमुख स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "मुजिरिस किस राज्य का प्रमुख बंदरगाह था? | Exam GK Quiz #shorts",
+   "question": "मुजिरिस किस राज्य का प्रमुख बंदरगाह था?"
+  },
+  {
+   "video_id": "IKDNquPMaao",
+   "question_id": "q0245",
+   "slot": "2026-12-17:morning",
+   "old_title": "गौतम बुद्ध किस कुल बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "गौतम बुद्ध किस कुल के थे? | Exam GK Quiz #shorts",
+   "question": "गौतम बुद्ध किस कुल के थे?"
+  },
+  {
+   "video_id": "YZuS8EyEAJU",
+   "question_id": "q0247",
+   "slot": "2026-12-17:afternoon",
+   "old_title": "मौर्य साम्राज्य की स्थापना का सच! 😱 Ancient History GK #shorts",
+   "new_title": "मौर्य साम्राज्य की स्थापना किसने की? | Ancient History GK #shorts",
+   "question": "मौर्य साम्राज्य की स्थापना किसने की?"
+  },
+  {
+   "video_id": "menuTOEjhhw",
+   "question_id": "q0249",
+   "slot": "2026-12-18:morning",
+   "old_title": "सांची का महान स्तूप आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "सांची का महान स्तूप किसने बनवाया? | Exam GK Quiz #shorts",
+   "question": "सांची का महान स्तूप किसने बनवाया?"
+  },
+  {
+   "video_id": "zAQwU4ufd6A",
+   "question_id": "q0250",
+   "slot": "2026-12-18:afternoon",
+   "old_title": "कण्व वंश का संस्थापक का सही उत्तर क्या है? ⚡ Exam GK Quiz #shorts",
+   "new_title": "कण्व वंश का संस्थापक कौन था? | Exam GK Quiz #shorts",
+   "question": "कण्व वंश का संस्थापक कौन था?"
+  },
+  {
+   "video_id": "_evDu9Kb060",
+   "question_id": "q0251",
+   "slot": "2026-12-19:morning",
+   "old_title": "प्राचीन पुरुषपुर आज क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "प्राचीन पुरुषपुर आज का कौन सा शहर है? | Exam GK Quiz #shorts",
+   "question": "प्राचीन पुरुषपुर आज का कौन सा शहर है?"
+  },
+  {
+   "video_id": "Ufjh3SHPsU8",
+   "question_id": "q0252",
+   "slot": "2026-12-19:afternoon",
+   "old_title": "चरक किस राजा के राजवैद्य बार-बार पूछा गया! 🎯 Exam GK Quiz #shorts",
+   "new_title": "चरक किस राजा के राजवैद्य थे? | Exam GK Quiz #shorts",
+   "question": "चरक किस राजा के राजवैद्य थे?"
+  },
+  {
+   "video_id": "NG3vLSEXlgM",
+   "question_id": "q0258",
+   "slot": "2026-12-20:afternoon",
+   "old_title": "1991 के आर्थिक सुधारों आज का GK सवाल 🔥 Exam GK Quiz #shorts",
+   "new_title": "1991 के आर्थिक सुधारों के समय वित्त मंत्री कौन थे? #shorts",
+   "question": "1991 के आर्थिक सुधारों के समय वित्त मंत्री कौन थे?"
+  },
+  {
+   "video_id": "zIWxUFK7U3I",
+   "question_id": "q0259",
+   "slot": "2026-12-21:morning",
+   "old_title": "भारत की राष्ट्रीय आय का पहला स्पेशल क्विज! 🧠 Exam GK Quiz #shorts",
+   "new_title": "भारत की राष्ट्रीय आय का पहला अनुमान किसने लगाया? #shorts",
+   "question": "भारत की राष्ट्रीय आय का पहला अनुमान किसने लगाया?"
+  },
+  {
+   "video_id": "nsX_0TwxMGE",
+   "question_id": "q0262",
+   "slot": "2026-12-21:afternoon",
+   "old_title": "ग्रेशम का नियम क्या कहता क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
+   "new_title": "ग्रेशम का नियम क्या कहता है? | Exam GK Quiz #shorts",
+   "question": "ग्रेशम का नियम क्या कहता है?"
+  },
+  {
+   "video_id": "xF8xYEhvEOc",
+   "question_id": "q0267",
+   "slot": "2026-12-22:morning",
+   "old_title": "राष्ट्रपति का चुनाव कै का सच! 😱 Indian Polity GK #shorts",
+   "new_title": "राष्ट्रपति का चुनाव कैसे होता है? | Indian Polity GK #shorts",
+   "question": "राष्ट्रपति का चुनाव कैसे होता है?"
+  }
+ ],
  "errors": [
   {
    "video_id": "0bOrK3EKSNA",
