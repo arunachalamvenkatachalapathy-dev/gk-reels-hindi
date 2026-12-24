@@ -72,7 +72,12 @@ def is_fragment_title(title, question):
             return False
         for candidate in (raw, clean):
             stem = _re.sub(r"[\s?।!]+$", "", candidate)
-            if stem.startswith(prefix) and len(prefix) < len(stem):
+            if len(prefix) >= len(stem):
+                continue
+            # A cut-down piece can start the question or be lifted from inside it
+            # (the old extractor dropped leading question words first), so a
+            # shorter verbatim run of the question counts as a fragment too.
+            if stem.startswith(prefix) or prefix in stem:
                 return True
         return False
     return False
