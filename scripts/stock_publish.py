@@ -15,12 +15,70 @@ import time
 import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import quote_plus
 
 ROOT = Path(__file__).resolve().parents[1]
 IST = timezone(timedelta(hours=5, minutes=30))
 MANIFEST_NAME = re.compile(r"^(q\d{4})_seo_manifest\.json$")
 QID = re.compile(r"^q(\d{4})$")
 DRIVE_SCOPE = ["https://www.googleapis.com/auth/drive.readonly"]
+
+# Affiliate links (owner rule 2026-12-25): a tagged Amazon search for the
+# video's topic goes in the first comment and in the description. beggy-21 is
+# his Associates tracking ID; the disclosure line is required by Amazon.
+AFFILIATE_TAG = "beggy-21"
+AFFILIATE_CHANNEL_LABEL = 'GK Snippets Hindi'
+AFFILIATE_DEFAULT_QUERY = 'ssc cgl books'
+AFFILIATE_DEFAULT_LABEL = 'SSC CGL GK/GS'
+AFFILIATE_DESC_HEAD = 'इस टॉपिक की किताबें'
+AFFILIATE_DISCLOSURE = 'यह affiliate लिंक है, मुझे थोड़ा कमीशन मिलता है।'
+AFFILIATE_COMMENT = 'आज के सवाल के लिए किताबें ({label}):\n{url}\nयह affiliate लिंक है, मुझे थोड़ा कमीशन मिलता है।\nShorts के कमेंट में लिंक क्लिक नहीं होता, कॉपी करके ब्राउज़र में खोलें।\nफ्री गाइड के लिए "gk snippets" कमेंट करें।'
+AFFILIATE_TOPICS = (
+    (("article", "constitution", "parliament", "president", "fundamental right", "amendment", "lok sabha", "rajya sabha", "supreme court", "governor"), "indian polity books", "Indian Polity"),
+    (("river", "mountain", "monsoon", "climate", "latitude", "ocean", "desert", "rainfall", "soil", "glacier"), "indian geography books", "Indian Geography"),
+    (("dynasty", "battle", "empire", "mughal", "chola", "harappan", "vedic", "inscription", "freedom struggle", "revolt"), "indian history books", "Indian History"),
+    (("gdp", "rbi", "inflation", "budget", "repo rate", "fiscal", "tax", "bank rate", "sebi"), "indian economy books", "Indian Economy"),
+    (("vitamin", "enzyme", "blood", "atom", "acid", "photosynthesis", "cell", "disease", "hormone"), "general science books", "General Science"),
+)
+
+
+def affiliate_pick(text):
+    """Search words for the video's topic: a narrower subject when the text names one."""
+    low = (text or "").lower()
+    for words, query, label in AFFILIATE_TOPICS:
+        if any(w in low for w in words):
+            return query, label
+    return AFFILIATE_DEFAULT_QUERY, AFFILIATE_DEFAULT_LABEL
+
+
+def affiliate_url(query):
+    return "https://www.amazon.in/s?k=" + quote_plus(query) + "&tag=" + AFFILIATE_TAG
+
+
+def affiliate_description(description, query, label):
+    head = AFFILIATE_DESC_HEAD + " (" + label + "): " + affiliate_url(query)
+    return (description or "").rstrip() + "\n\n" + head + "\n" + AFFILIATE_DISCLOSURE
+
+
+def affiliate_comment(label, query):
+    return AFFILIATE_COMMENT.format(label=label, url=affiliate_url(query))
+
+
+def post_affiliate_comment(youtube, video_id, text):
+    """First comment on the new upload. Never silent: a refusal is recorded and named."""
+    try:
+        body = {"snippet": {"videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text}}}}
+        res = youtube.commentThreads().insert(part="snippet", body=body).execute()
+        cid = res.get("id")
+        print("AFFILIATE_COMMENT posted video=%s comment=%s" % (video_id, cid))
+        return {"status": "posted", "comment_id": cid, "text": text}
+    except Exception as exc:
+        msg = str(exc)
+        low = msg.lower()
+        scope = "youtube.force-ssl" if ("scope" in low or "insufficient" in low or "forbidden" in low or "403" in low) else "unknown"
+        print("::warning title=Affiliate comment not posted::channel=%s video=%s missing_scope=%s reason=%s" % (AFFILIATE_CHANNEL_LABEL, video_id, scope, msg[:200]))
+        return {"status": "not_posted", "missing_scope": scope, "error": msg[:300], "text": text}
+
 
 # A manifest title is "broken" when the old title builder cut the question down to
 # a fragment and pasted it into a template. Those titles must not go out again.
@@ -465,6 +523,8 @@ def main():
         return
 
     qid, seo, payload, upload_title = chosen
+    affiliate_query_used, affiliate_label_used = affiliate_pick(upload_title + " " + seo.get("description", ""))
+    seo = dict(seo, description=affiliate_description(seo.get("description", ""), affiliate_query_used, affiliate_label_used))
     video_path = work / (qid + ".mp4")
     video_path.write_bytes(payload)
     state["slots"][slot["key"]] = dict(slot, status="pending", question_id=qid, run_id=os.getenv("GITHUB_RUN_ID"))
@@ -479,6 +539,9 @@ def main():
     state["slots"][slot["key"]].update(status="published", youtube_id=receipt, destinations=destinations, published_at=datetime.now(timezone.utc).isoformat())
     state.setdefault("published_ids", []).append(qid)
     persist(sd, state, config, "Record confirmed Hindi stock YouTube receipt")
+
+    state["slots"][slot["key"]]["affiliate_comment"] = post_affiliate_comment(youtube, receipt, affiliate_comment(affiliate_label_used, affiliate_query_used))
+    persist(sd, state, config, "Record Hindi stock affiliate comment status")
     if config.get("instagram_enabled", False):
         try:
             from upload_instagram import upload_reel
