@@ -65,6 +65,28 @@ def _ensure_ffmpeg():
     return ffmpeg, ffprobe
 
 
+def frame_dimensions(video_path):
+    """(width, height) read from the file itself, not from the manifest."""
+    ffmpeg, ffprobe = _ensure_ffmpeg()
+    out = subprocess.check_output([ffprobe, "-v", "error", "-select_streams", "v:0",
+                                   "-show_entries", "stream=width,height",
+                                   "-of", "csv=p=0", str(video_path)]).decode().strip()
+    width, height = [int(x) for x in out.splitlines()[0].split(",")[:2]]
+    return width, height
+
+
+def require_reel_aspect(video_path):
+    """Refuse anything that is not 9:16. A reel or Short that ships square is a defect."""
+    width, height = frame_dimensions(video_path)
+    if not width or not height:
+        raise ValueError("Could not read the frame size of " + str(video_path))
+    ratio = width / float(height)
+    if abs(ratio - 9.0 / 16.0) > 0.01:
+        raise ValueError("Refusing to publish: frame is %dx%d, aspect %.3f, not 9:16" % (width, height, ratio))
+    print("FRAME_ASPECT ok %dx%d (9:16)" % (width, height))
+    return width, height
+
+
 def burn_affiliate_link(video_path, url, seconds=OVERLAY_SECONDS):
     """Burn the tagged link into the last seconds of the frame; returns the new path."""
     ffmpeg, ffprobe = _ensure_ffmpeg()
@@ -601,7 +623,8 @@ def main():
     video_path.write_bytes(payload)
     if overlay_needed(slot["key"]):
         video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
-    state["slots"][slot["key"]] = dict(slot, status="pending", question_id=qid, run_id=os.getenv("GITHUB_RUN_ID"))
+    frame_width, frame_height = require_reel_aspect(video_path)
+    state["slots"][slot["key"]] = dict(slot, status="pending", frame="%dx%d" % (frame_width, frame_height), question_id=qid, run_id=os.getenv("GITHUB_RUN_ID"))
     persist(sd, state, config, "Reserve exact Hindi stock asset before external upload")
     try:
         receipt = upload_short(str(video_path), upload_title, seo.get("description", ""), tags=seo.get("tags"))
