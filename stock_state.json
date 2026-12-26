@@ -1892,7 +1892,13 @@
       "destinations": {
         "youtube": "C9nR5tMAsNk"
       },
-      "published_at": "2026-12-26T02:07:23.995234+00:00"
+      "published_at": "2026-12-26T02:07:23.995234+00:00",
+      "affiliate_comment": {
+        "status": "not_posted",
+        "missing_scope": "youtube.force-ssl",
+        "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
+        "text": "आज के सवाल के लिए किताबें (SSC CGL GK/GS):\nhttps://www.amazon.in/s?k=ssc+cgl+books&tag=beggy-21\nयह affiliate लिंक है, मुझे थोड़ा कमीशन मिलता है।\nShorts के कमेंट में लिंक क्लिक नहीं होता, कॉपी करके ब्राउज़र में खोलें।\nफ्री गाइड के लिए \"gk snippets\" कमेंट करें।"
+      }
     }
   },
   "published_ids": [
