@@ -591,10 +591,10 @@ def main():
     qid, seo, payload, upload_title = chosen
     affiliate_query_used, affiliate_label_used = affiliate_pick(upload_title + " " + seo.get("description", ""))
     seo = dict(seo, description=affiliate_description(seo.get("description", ""), affiliate_query_used, affiliate_label_used))
-    if overlay_needed(slot["key"]):
-        video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
     video_path = work / (qid + ".mp4")
     video_path.write_bytes(payload)
+    if overlay_needed(slot["key"]):
+        video_path = burn_affiliate_link(video_path, affiliate_url(affiliate_query_used))
     state["slots"][slot["key"]] = dict(slot, status="pending", question_id=qid, run_id=os.getenv("GITHUB_RUN_ID"))
     persist(sd, state, config, "Reserve exact Hindi stock asset before external upload")
     try:
