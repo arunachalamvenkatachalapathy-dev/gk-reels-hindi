@@ -1967,10 +1967,15 @@
       "slot": "morning",
       "opens_at": "2026-12-28T07:30:00+05:30",
       "drift_seconds": 412,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q0295",
-      "run_id": "52206987058"
+      "run_id": "52206987058",
+      "youtube_id": "RC7CTS51Fcw",
+      "destinations": {
+        "youtube": "RC7CTS51Fcw"
+      },
+      "published_at": "2026-12-28T02:07:14.802153+00:00"
     }
   },
   "published_ids": [
@@ -2085,7 +2090,8 @@
     "q0286",
     "q0287",
     "q0289",
-    "q0294"
+    "q0294",
+    "q0295"
   ],
   "checks": [
     {
