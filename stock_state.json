@@ -1988,10 +1988,15 @@
       "slot": "afternoon",
       "opens_at": "2026-12-28T19:30:00+05:30",
       "drift_seconds": 514,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q0296",
-      "run_id": "52311700771"
+      "run_id": "52311700771",
+      "youtube_id": "51eW-Kl92Ak",
+      "destinations": {
+        "youtube": "51eW-Kl92Ak"
+      },
+      "published_at": "2026-12-28T14:09:00.522519+00:00"
     }
   },
   "published_ids": [
@@ -2107,7 +2112,8 @@
     "q0287",
     "q0289",
     "q0294",
-    "q0295"
+    "q0295",
+    "q0296"
   ],
   "checks": [
     {
