@@ -2093,10 +2093,15 @@
       "slot": "morning",
       "opens_at": "2026-12-31T07:30:00+05:30",
       "drift_seconds": 479,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q0307",
-      "run_id": "52883817491"
+      "run_id": "52883817491",
+      "youtube_id": "dKvysINnR18",
+      "destinations": {
+        "youtube": "dKvysINnR18"
+      },
+      "published_at": "2026-12-31T02:08:25.025407+00:00"
     }
   },
   "published_ids": [
@@ -2217,7 +2222,8 @@
     "q0300",
     "q0301",
     "q0304",
-    "q0305"
+    "q0305",
+    "q0307"
   ],
   "checks": [
     {
