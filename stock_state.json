@@ -2156,10 +2156,15 @@
       "slot": "afternoon",
       "opens_at": "2027-01-01T19:30:00+05:30",
       "drift_seconds": 262,
-      "status": "pending",
+      "status": "published",
       "frame": "1080x1920",
       "question_id": "q0311",
-      "run_id": "53149054011"
+      "run_id": "53149054011",
+      "youtube_id": "pJBhKIZsjnw",
+      "destinations": {
+        "youtube": "pJBhKIZsjnw"
+      },
+      "published_at": "2027-01-01T14:04:43.766664+00:00"
     }
   },
   "published_ids": [
@@ -2283,7 +2288,8 @@
     "q0305",
     "q0307",
     "q0308",
-    "q0309"
+    "q0309",
+    "q0311"
   ],
   "checks": [
     {
@@ -5034,6 +5040,7 @@
     "स्वराज मेरा जन्मसिद्ध अधिकार है! SSC, UP Police GK #shorts",
     "हड़प्पा सभ्यता की खोज किसने की? 🤔 #shorts #gkquiz",
     "हड़प्पावासियों ने दुनिया का सच! 😱 Ancient History GK #shorts",
-    "हिमालय किस प्राचीन सागर से उठा? | Geography GK #shorts"
+    "हिमालय किस प्राचीन सागर से उठा? | Geography GK #shorts",
+    "यादव वंश की राजधानी कौन सी थी? | Exam GK Quiz #shorts"
   ]
 }
