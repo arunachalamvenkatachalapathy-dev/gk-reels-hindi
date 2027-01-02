@@ -226,6 +226,14 @@ def format_smart_title_hi(q, day, slot, topic_name="सामान्य ज्
         if fitted:
             return fitted, entity
 
+    # Too long for the mobile-short form: keep the whole question instead of
+    # cutting it. Drop the "| Exam GK Quiz" suffix first, then the hashtag, and
+    # only clip when the question itself is past YouTube's title limit.
+    for text in (direct_q, trimmed_q):
+        for cand in (f"{text} #shorts", text):
+            if text and len(cand) <= 100:
+                return cand, entity
+
     # Still longer than the mobile limit: shorten at a word boundary, drop a
     # trailing postposition so the cut does not hang, and mark it with an ellipsis.
     budget = 68 - len("… #shorts")
