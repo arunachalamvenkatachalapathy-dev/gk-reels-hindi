@@ -2171,6 +2171,16 @@
         "error": "<HttpError 403 when requesting https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet&alt=json returned \"Request had insufficient authentication scopes.\". Details: \"[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]\">",
         "text": "आज के सवाल के लिए किताबें (SSC CGL GK/GS):\nhttps://www.amazon.in/s?k=ssc+cgl+books&tag=beggy-21\nयह affiliate लिंक है, मुझे थोड़ा कमीशन मिलता है।\nShorts के कमेंट में लिंक क्लिक नहीं होता, कॉपी करके ब्राउज़र में खोलें।\nफ्री गाइड के लिए \"gk snippets\" कमेंट करें।"
       }
+    },
+    "2027-01-02:morning": {
+      "key": "2027-01-02:morning",
+      "slot": "morning",
+      "opens_at": "2027-01-02T07:30:00+05:30",
+      "drift_seconds": 470,
+      "status": "pending",
+      "frame": "1080x1920",
+      "question_id": "q0313",
+      "run_id": "53233686213"
     }
   },
   "published_ids": [
@@ -4615,6 +4625,18 @@
       "event": "schedule",
       "slot": null,
       "mode": "scheduled"
+    },
+    {
+      "at": "2027-01-02T02:07:49.630385+00:00",
+      "run_id": "53233686213",
+      "event": "workflow_dispatch",
+      "slot": {
+        "key": "2027-01-02:morning",
+        "slot": "morning",
+        "opens_at": "2027-01-02T07:30:00+05:30",
+        "drift_seconds": 470
+      },
+      "mode": "scheduled"
     }
   ],
   "skipped_external": [],
@@ -4996,6 +5018,7 @@
     "मौलिक अधिकार संविधान का सच! 😱 Indian Polity GK #shorts",
     "मौलिक कर्तव्य संविधान का सच! Indian Polity GK #shorts",
     "म्यांमार भारत से कब अलग हुआ? 🎯 British India GK #shorts",
+    "यादव वंश की राजधानी कौन सी थी? | Exam GK Quiz #shorts",
     "यूरो कप किस खेल से जुड़ा का सच! Exam GK Quiz #shorts",
     "योग दर्शन के प्रतिपादक क्या आप जानते हैं? 🤔 Exam GK Quiz #shorts",
     "राज्य लोक सेवा आयोग के सदस्य कौन नियुक्त करता है? 🚨 UP Police GK #shorts",
@@ -5053,7 +5076,6 @@
     "स्वराज मेरा जन्मसिद्ध अधिकार है! SSC, UP Police GK #shorts",
     "हड़प्पा सभ्यता की खोज किसने की? 🤔 #shorts #gkquiz",
     "हड़प्पावासियों ने दुनिया का सच! 😱 Ancient History GK #shorts",
-    "हिमालय किस प्राचीन सागर से उठा? | Geography GK #shorts",
-    "यादव वंश की राजधानी कौन सी थी? | Exam GK Quiz #shorts"
+    "हिमालय किस प्राचीन सागर से उठा? | Geography GK #shorts"
   ]
 }
